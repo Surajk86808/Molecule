@@ -1,0 +1,125 @@
+﻿  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/5) ...
+   Generating static pages (1/5) 
+   Generating static pages (2/5) 
+   Generating static pages (3/5) 
+node.exe : TypeError: 
+Cannot read properties of 
+undefined (reading 'S')
+At C:\Program 
+Files\nodejs\npx.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (T  
+  ypeError: Cann...d (r   
+ eading 'S'):String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+    at 
+fM.exports.fw.exports 
+(D:\New folder\.next\serve
+r\app\page.js:389:97864)
+    at D:\New folder\.next
+\server\app\page.js:393:39
+13
+    at 9898 (D:\New folder
+\.next\server\app\page.js:
+393:3951)
+    at Object.t [as 
+require] (D:\New folder\.n
+ext\server\webpack-runtime
+.js:1:127)
+    at require (D:\New fol
+der\node_modules\next\dist
+\compiled\next-server\app-
+page.runtime.prod.js:17:18
+811)
+    at A (D:\New folder\no
+de_modules\next\dist\compi
+led\next-server\app-page.r
+untime.prod.js:12:94398)
+    at R (D:\New folder\no
+de_modules\next\dist\compi
+led\next-server\app-page.r
+untime.prod.js:12:92949)
+    at rR (D:\New folder\n
+ode_modules\next\dist\comp
+iled\next-server\app-page.
+runtime.prod.js:12:33975)
+    at nL (D:\New folder\n
+ode_modules\next\dist\comp
+iled\next-server\app-page.
+runtime.prod.js:12:62305)
+    at nB (D:\New folder\n
+ode_modules\next\dist\comp
+iled\next-server\app-page.
+runtime.prod.js:12:67539) 
+{
+  digest: '3000936956'
+}
+
+Error occurred 
+prerendering page "/". 
+Read more: https://nextjs.
+org/docs/messages/prerende
+r-error
+
+TypeError: Cannot read 
+properties of undefined 
+(reading 'S')
+    at 
+fM.exports.fw.exports 
+(D:\New folder\.next\serve
+r\app\page.js:389:97864)
+    at D:\New folder\.next
+\server\app\page.js:393:39
+13
+    at 9898 (D:\New folder
+\.next\server\app\page.js:
+393:3951)
+    at Object.t [as 
+require] (D:\New folder\.n
+ext\server\webpack-runtime
+.js:1:127)
+    at require (D:\New fol
+der\node_modules\next\dist
+\compiled\next-server\app-
+page.runtime.prod.js:17:18
+811)
+    at A (D:\New folder\no
+de_modules\next\dist\compi
+led\next-server\app-page.r
+untime.prod.js:12:94398)
+    at R (D:\New folder\no
+de_modules\next\dist\compi
+led\next-server\app-page.r
+untime.prod.js:12:92949)
+    at rR (D:\New folder\n
+ode_modules\next\dist\comp
+iled\next-server\app-page.
+runtime.prod.js:12:33975)
+    at nL (D:\New folder\n
+ode_modules\next\dist\comp
+iled\next-server\app-page.
+runtime.prod.js:12:62305)
+    at nB (D:\New folder\n
+ode_modules\next\dist\comp
+iled\next-server\app-page.
+runtime.prod.js:12:67539)
+ Γ£ô Generating static pages (5/5)
+
+> Export encountered 
+errors on following paths:
+	/page: /
